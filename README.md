@@ -1,5 +1,3 @@
-cat << 'EOF' > README.md
-
 # Git & GitHub Practice Exercise
  
 ## Student Information
@@ -12,7 +10,7 @@ Name: Rocksana Parvin Munni
 
 Fav Programming Language: C++
  
----
+
  
 ## Lab Report Summary
 
@@ -34,7 +32,7 @@ This exercise covers the core workflow of using Git for version control and coll
  
 ### Conclusion
 
-Successfully integrated local changes back into the master repository, establishing a clean, traceable version history[cite: 1].
+Successfully integrated local changes back into the master repository, establishing a clean, traceable version history.
 
 
  
